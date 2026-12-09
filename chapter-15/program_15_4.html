@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>To-Do</title>
+  <link rel="stylesheet" href="todo.css"></head>
+<body>
+  <h1>My Tasks</h1>
+  <form id="add-form">
+    <input id="new-task" placeholder="What needs to be done?">
+    <button>Add</button>
+  </form>
+  <nav id="filters">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="open">Open</button>
+    <button data-filter="done">Done</button>
+  </nav>
+  <ul id="list"></ul>
+  <p id="summary"></p>
+  <script src="todo-app.js"></script>
+</body>
+</html>

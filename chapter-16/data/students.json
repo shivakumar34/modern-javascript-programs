@@ -1,0 +1,17 @@
+[
+  {
+    "roll": 1,
+    "name": "Asha",
+    "cgpa": 8.7
+  },
+  {
+    "roll": 2,
+    "name": "Ravi",
+    "cgpa": 9.1
+  },
+  {
+    "roll": 3,
+    "name": "Kiran",
+    "cgpa": 9.3
+  }
+]

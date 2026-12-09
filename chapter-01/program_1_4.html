@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head><title>My First Page</title></head>
+<body>
+  <h1 id="title">Welcome</h1>
+  <button id="btn">Click me</button>
+  <p id="msg"></p>
+  <script>
+    const btn = document.getElementById("btn");
+    let count = 0;
+    btn.addEventListener("click", () => {
+      count++;
+      document.getElementById("msg").textContent =
+        `Button clicked ${count} time(s)`;
+    });
+  </script>
+</body>
+</html>

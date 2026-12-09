@@ -1,0 +1,11 @@
+/* todo.css: styles for the to-do app */
+body { font-family: system-ui, sans-serif; max-width: 32rem;
+       margin: 2rem auto; }
+#add-form { display: flex; gap: 0.5rem; }
+#new-task { flex: 1; padding: 0.5rem; }
+#filters button.active { font-weight: bold;
+                         text-decoration: underline; }
+#list li { display: flex; justify-content: space-between;
+           padding: 0.4rem 0; cursor: pointer; }
+#list li.done span { text-decoration: line-through; color: gray; }
+.delete { border: none; background: none; color: crimson; }
